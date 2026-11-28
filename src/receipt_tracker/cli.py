@@ -8,6 +8,7 @@ from pathlib import Path
 from typing import Annotated
 
 import typer
+from dotenv import load_dotenv
 
 from receipt_tracker import __version__
 
@@ -36,6 +37,8 @@ def main(
     ] = False,
 ) -> None:
     """Import receipts into a local expense ledger."""
+    # Settings like OCR_PROVIDER come from .env. Real environment variables take precedence.
+    load_dotenv()
 
 
 @app.command("import")

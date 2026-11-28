@@ -1,5 +1,5 @@
 # Personal receipts: never commit
-receipts/
+/receipts/
 
 # Secrets and local data
 .env
