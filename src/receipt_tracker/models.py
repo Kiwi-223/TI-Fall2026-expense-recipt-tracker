@@ -1,15 +1,20 @@
 """Data shapes shared by every OCR provider and the ledger.
 
-Money is always `Decimal`, never `float`. Every field can be `None`, because OCR misses things;
-the user fills gaps later (milestone M6).
+Money is always `Decimal`, never `float`. Money amounts (totals, tax, line amounts) always have
+exactly 2 decimal places, e.g. `12.60`. Unit prices and quantities keep their full precision,
+because fuel receipts use values like `$3.199` per gallon and `12.450` gallons.
+
+Every field can be `None`, because OCR misses things; the user fills gaps later (milestone M6).
 """
 
 from __future__ import annotations
 
 from dataclasses import dataclass, field
 from datetime import date
-from decimal import Decimal
+from decimal import ROUND_HALF_UP, Decimal
 from typing import Any
+
+CENTS = Decimal("0.01")
 
 
 def _to_decimal(value: Any) -> Decimal | None:
@@ -18,6 +23,12 @@ def _to_decimal(value: Any) -> Decimal | None:
     if isinstance(value, float):
         raise TypeError("Money must not be a float; pass a string like '12.34'.")
     return Decimal(str(value))
+
+
+def to_money(value: Any) -> Decimal | None:
+    """Convert to a Decimal with exactly 2 decimal places, rounding half up (12.345 -> 12.35)."""
+    amount = _to_decimal(value)
+    return None if amount is None else amount.quantize(CENTS, rounding=ROUND_HALF_UP)
 
 
 def _to_date(value: Any) -> date | None:
@@ -32,6 +43,9 @@ class LineItem:
     quantity: Decimal | None = None
     unit_price: Decimal | None = None
     amount: Decimal | None = None
+
+    def __post_init__(self) -> None:
+        self.amount = to_money(self.amount)
 
     @classmethod
     def from_dict(cls, data: dict[str, Any]) -> LineItem:
@@ -55,6 +69,12 @@ class ParsedReceipt:
     currency: str | None = None  # ISO 4217, e.g. "USD"
     line_items: list[LineItem] = field(default_factory=list)
     confidence: float | None = None  # 0..1, provider's overall confidence
+
+    def __post_init__(self) -> None:
+        # Applies however the receipt is built (from_dict, a provider adapter, or directly).
+        self.total = to_money(self.total)
+        self.subtotal = to_money(self.subtotal)
+        self.tax = to_money(self.tax)
 
     @classmethod
     def from_dict(cls, data: dict[str, Any], *, provider: str, raw_json: str) -> ParsedReceipt:

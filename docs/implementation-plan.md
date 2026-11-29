@@ -45,7 +45,7 @@ Before writing code, the team works through five planning steps in order. Each s
 |---|---|
 | NFR1 | Works fully offline with the mock provider. No API keys are needed to develop or run tests. |
 | NFR2 | All data stays on the user's machine in a local database file. |
-| NFR3 | Money is exact: `Decimal` in code, decimal strings in the database. |
+| NFR3 | Money is exact: `Decimal` in code, decimal strings in the database. Amounts always have 2 decimal places (`12.60`); unit prices and quantities keep full precision (`3.199`). |
 | NFR4 | No secrets or personal receipts are ever committed. |
 | NFR5 | Runs on Python 3.12+ on Windows, macOS and Linux. |
 
@@ -203,6 +203,7 @@ class OcrProvider(Protocol):
 ```
 
 - Use `Decimal` for money, never `float`.
+- `total`, `subtotal`, `tax` and line-item `amount` are always rounded to exactly 2 decimal places (half up), so `12.6` becomes `12.60`. `unit_price` and `quantity` keep full precision, because fuel receipts use values like `$3.199` and `12.450` gallons.
 - Any field can be `None` because OCR isn't perfect. The user fixes gaps later (milestone M6).
 - `get_provider()` in `ocr/__init__.py` returns the provider named by the `OCR_PROVIDER` env var (`mock` by default).
 
