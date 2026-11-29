@@ -275,7 +275,7 @@ The last command should print the parsed receipt. Running it a second time shoul
 
 1. In the Azure portal, create a **Document Intelligence** resource. The free **F0** tier is enough.
 2. Copy its **endpoint** and one **key** into your `.env`, and set `OCR_PROVIDER=azure`.
-3. Run `make import FILE=path/to/your/receipt.jpg`.
+3. Run `make import FILE=path/to/your/receipt.jpg`. Until M3 adds the Azure provider, use the dev tool instead: `make try-azure FILE=path/to/your/receipt.pdf` (or `python scripts/try_azure.py <file> --save response.json`). Each run uses 1 free page.
 4. If you want to add a new test fixture, save the raw response JSON. **Remove anything personal first**, such as card digits, names and addresses.
 
 ---
