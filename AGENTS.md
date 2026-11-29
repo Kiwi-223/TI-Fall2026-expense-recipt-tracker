@@ -26,18 +26,23 @@ rates, bank-feed matching and a desktop UI.
 
 ## Project status: what exists today
 
-The repo is in the **planning phase**. Most of what this file describes is **planned**, and
-each item is tagged with the milestone that builds it. When a milestone lands, its PR
-removes the tag here.
+M0, M1 and M3 have landed in part; the rest is **planned**, and each item is tagged with the
+milestone that builds it. When a milestone lands, its PR removes the tag here. **`CLAUDE.md`
+("Architecture decisions (as built)") records how the existing code actually behaves**, including
+known gaps.
 
 | Piece | Status |
 |---|---|
 | Implementation plan, README, `.gitignore`, this file, `CLAUDE.md` | **Exists** |
 | `main` protection (GitHub ruleset "Protect main") | **Exists** (see Workflow rules) |
-| `pyproject.toml`, `Makefile`, `.env.example`, CI, `.claude/settings.json`, `AI_NOTES.md` | Planned, **M0** |
-| `models.py`, `failures.py`, OCR interface + mock provider, first fixture | Planned, **M1** |
+| `pyproject.toml`, `Makefile`, `.env.example`, CI (Linux/Windows/macOS) | **Exists** (M0) |
+| `.claude/settings.json`, `make check-settings`, `make help`, `AI_NOTES.md` | Planned, **M0** |
+| `models.py`, `hashing.py`, OCR interface + mock provider, `sample1` fixture | **Exists** (M1) |
+| `failures.py` (`FailureKind`), `OcrError` | Planned, **M1** |
+| `receipts import` that parses and **prints** (no saving yet) | **Exists** |
+| `.claude/agents/plan-reviewer.md`, `scripts/try_azure.py` (`make try-azure`) | **Exists** |
 | SQLite migrations + `db.py` | Planned, **M2** |
-| Azure adapter | Planned, **M3** |
+| Azure adapter (`ocr/azure.py`) + recorded response fixtures | **Exists** (M3); mapping Azure errors to `FailureKind` is planned |
 | More fixtures, Tesseract adapter | Planned, **M4** |
 | `receipts import` with dedup + audit log | Planned, **M5** |
 | `list` / `show` / `edit` / `delete` / `export` | Planned, **M6** |
