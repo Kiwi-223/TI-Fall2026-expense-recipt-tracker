@@ -1,0 +1,2422 @@
+{
+  "status": "succeeded",
+  "createdDateTime": "2026-11-29T00:26:22Z",
+  "lastUpdatedDateTime": "2026-11-29T00:26:23Z",
+  "analyzeResult": {
+    "apiVersion": "2024-11-30",
+    "modelId": "prebuilt-receipt",
+    "stringIndexType": "textElements",
+    "content": "Sample Street Grill\n100 Example Blvd\nAnytown, UT 84000\nPhone (555) 010-0100\n01/15/2026\n12:30:45 PM\nOrder Id: 1000000000000001\n12 - EAT-IN\nEmployee: Sam T\n1 Chicken Tender Meal\n$9.50\nHoney Mustard\n$0.00\nRegular Drink\n$0.00\n1 Fries\n$2.25\nSub Total\n$11.75\nSales Tax\n$0.85\nOrder Total\n$12.60\nVisa\n$12.60\nCard#: ************ 0000\nAuthorization: 000000\n-- > Order Closed <--\nThank you for visiting!\nSAMPLE RECEIPT - NOT REAL",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "angle": -0.15240000188350677,
+        "width": 600,
+        "height": 950,
+        "unit": "pixel",
+        "words": [
+          {
+            "content": "Sample",
+            "polygon": [
+              93,
+              39,
+              222,
+              39,
+              222,
+              77,
+              93,
+              77
+            ],
+            "confidence": 0.993,
+            "span": {
+              "offset": 0,
+              "length": 6
+            }
+          },
+          {
+            "content": "Street",
+            "polygon": [
+              248,
+              39,
+              373,
+              39,
+              373,
+              75,
+              248,
+              77
+            ],
+            "confidence": 0.995,
+            "span": {
+              "offset": 7,
+              "length": 6
+            }
+          },
+          {
+            "content": "Grill",
+            "polygon": [
+              399,
+              38,
+              505,
+              38,
+              505,
+              73,
+              400,
+              75
+            ],
+            "confidence": 0.975,
+            "span": {
+              "offset": 14,
+              "length": 5
+            }
+          },
+          {
+            "content": "100",
+            "polygon": [
+              193,
+              86,
+              233,
+              86,
+              233,
+              112,
+              193,
+              112
+            ],
+            "confidence": 0.997,
+            "span": {
+              "offset": 20,
+              "length": 3
+            }
+          },
+          {
+            "content": "Example",
+            "polygon": [
+              248,
+              86,
+              339,
+              86,
+              339,
+              113,
+              248,
+              112
+            ],
+            "confidence": 0.995,
+            "span": {
+              "offset": 24,
+              "length": 7
+            }
+          },
+          {
+            "content": "Blvd",
+            "polygon": [
+              354,
+              86,
+              407,
+              86,
+              407,
+              112,
+              354,
+              112
+            ],
+            "confidence": 0.988,
+            "span": {
+              "offset": 32,
+              "length": 4
+            }
+          },
+          {
+            "content": "Anytown,",
+            "polygon": [
+              185,
+              121,
+              288,
+              121,
+              288,
+              146,
+              185,
+              147
+            ],
+            "confidence": 0.995,
+            "span": {
+              "offset": 37,
+              "length": 8
+            }
+          },
+          {
+            "content": "UT",
+            "polygon": [
+              307,
+              121,
+              333,
+              120,
+              333,
+              146,
+              307,
+              146
+            ],
+            "confidence": 0.996,
+            "span": {
+              "offset": 46,
+              "length": 2
+            }
+          },
+          {
+            "content": "84000",
+            "polygon": [
+              347,
+              120,
+              413,
+              120,
+              413,
+              145,
+              347,
+              146
+            ],
+            "confidence": 0.997,
+            "span": {
+              "offset": 49,
+              "length": 5
+            }
+          },
+          {
+            "content": "Phone",
+            "polygon": [
+              167,
+              155,
+              233,
+              154,
+              233,
+              180,
+              167,
+              179
+            ],
+            "confidence": 0.996,
+            "span": {
+              "offset": 55,
+              "length": 5
+            }
+          },
+          {
+            "content": "(555)",
+            "polygon": [
+              250,
+              154,
+              309,
+              154,
+              309,
+              180,
+              250,
+              180
+            ],
+            "confidence": 0.994,
+            "span": {
+              "offset": 61,
+              "length": 5
+            }
+          },
+          {
+            "content": "010-0100",
+            "polygon": [
+              328,
+              154,
+              433,
+              154,
+              433,
+              179,
+              328,
+              179
+            ],
+            "confidence": 0.992,
+            "span": {
+              "offset": 67,
+              "length": 8
+            }
+          },
+          {
+            "content": "01/15/2026",
+            "polygon": [
+              34,
+              212,
+              169,
+              211,
+              169,
+              234,
+              34,
+              234
+            ],
+            "confidence": 0.995,
+            "span": {
+              "offset": 76,
+              "length": 10
+            }
+          },
+          {
+            "content": "12:30:45",
+            "polygon": [
+              418,
+              212,
+              523,
+              212,
+              523,
+              234,
+              418,
+              234
+            ],
+            "confidence": 0.995,
+            "span": {
+              "offset": 87,
+              "length": 8
+            }
+          },
+          {
+            "content": "PM",
+            "polygon": [
+              539,
+              212,
+              567,
+              211,
+              567,
+              234,
+              539,
+              233
+            ],
+            "confidence": 0.996,
+            "span": {
+              "offset": 96,
+              "length": 2
+            }
+          },
+          {
+            "content": "Order",
+            "polygon": [
+              34,
+              245,
+              102,
+              245,
+              102,
+              268,
+              34,
+              269
+            ],
+            "confidence": 0.992,
+            "span": {
+              "offset": 99,
+              "length": 5
+            }
+          },
+          {
+            "content": "Id:",
+            "polygon": [
+              117,
+              245,
+              150,
+              245,
+              150,
+              268,
+              117,
+              268
+            ],
+            "confidence": 0.991,
+            "span": {
+              "offset": 105,
+              "length": 3
+            }
+          },
+          {
+            "content": "1000000000000001",
+            "polygon": [
+              170,
+              245,
+              380,
+              245,
+              380,
+              268,
+              170,
+              268
+            ],
+            "confidence": 0.989,
+            "span": {
+              "offset": 109,
+              "length": 16
+            }
+          },
+          {
+            "content": "12",
+            "polygon": [
+              35,
+              279,
+              61,
+              279,
+              61,
+              302,
+              35,
+              302
+            ],
+            "confidence": 0.997,
+            "span": {
+              "offset": 126,
+              "length": 2
+            }
+          },
+          {
+            "content": "-",
+            "polygon": [
+              79,
+              279,
+              86,
+              279,
+              86,
+              302,
+              79,
+              302
+            ],
+            "confidence": 0.995,
+            "span": {
+              "offset": 129,
+              "length": 1
+            }
+          },
+          {
+            "content": "EAT-IN",
+            "polygon": [
+              103,
+              279,
+              184,
+              279,
+              184,
+              302,
+              103,
+              302
+            ],
+            "confidence": 0.991,
+            "span": {
+              "offset": 131,
+              "length": 6
+            }
+          },
+          {
+            "content": "Employee:",
+            "polygon": [
+              34,
+              313,
+              150,
+              313,
+              150,
+              338,
+              34,
+              339
+            ],
+            "confidence": 0.992,
+            "span": {
+              "offset": 138,
+              "length": 9
+            }
+          },
+          {
+            "content": "Sam",
+            "polygon": [
+              170,
+              313,
+              207,
+              313,
+              207,
+              338,
+              170,
+              338
+            ],
+            "confidence": 0.998,
+            "span": {
+              "offset": 148,
+              "length": 3
+            }
+          },
+          {
+            "content": "T",
+            "polygon": [
+              221,
+              312,
+              237,
+              312,
+              237,
+              338,
+              221,
+              338
+            ],
+            "confidence": 0.992,
+            "span": {
+              "offset": 152,
+              "length": 1
+            }
+          },
+          {
+            "content": "1",
+            "polygon": [
+              35,
+              368,
+              48,
+              368,
+              48,
+              393,
+              35,
+              393
+            ],
+            "confidence": 0.992,
+            "span": {
+              "offset": 154,
+              "length": 1
+            }
+          },
+          {
+            "content": "Chicken",
+            "polygon": [
+              63,
+              369,
+              154,
+              369,
+              154,
+              393,
+              63,
+              393
+            ],
+            "confidence": 0.996,
+            "span": {
+              "offset": 156,
+              "length": 7
+            }
+          },
+          {
+            "content": "Tender",
+            "polygon": [
+              169,
+              369,
+              248,
+              368,
+              248,
+              393,
+              169,
+              393
+            ],
+            "confidence": 0.995,
+            "span": {
+              "offset": 164,
+              "length": 6
+            }
+          },
+          {
+            "content": "Meal",
+            "polygon": [
+              261,
+              368,
+              314,
+              368,
+              314,
+              392,
+              261,
+              392
+            ],
+            "confidence": 0.992,
+            "span": {
+              "offset": 171,
+              "length": 4
+            }
+          },
+          {
+            "content": "$9.50",
+            "polygon": [
+              497,
+              370,
+              565,
+              370,
+              565,
+              392,
+              498,
+              393
+            ],
+            "confidence": 0.995,
+            "span": {
+              "offset": 176,
+              "length": 5
+            }
+          },
+          {
+            "content": "Honey",
+            "polygon": [
+              87,
+              403,
+              154,
+              404,
+              154,
+              428,
+              87,
+              429
+            ],
+            "confidence": 0.997,
+            "span": {
+              "offset": 182,
+              "length": 5
+            }
+          },
+          {
+            "content": "Mustard",
+            "polygon": [
+              169,
+              404,
+              262,
+              403,
+              262,
+              427,
+              169,
+              428
+            ],
+            "confidence": 0.996,
+            "span": {
+              "offset": 188,
+              "length": 7
+            }
+          },
+          {
+            "content": "$0.00",
+            "polygon": [
+              497,
+              404,
+              564,
+              404,
+              564,
+              426,
+              498,
+              427
+            ],
+            "confidence": 0.995,
+            "span": {
+              "offset": 196,
+              "length": 5
+            }
+          },
+          {
+            "content": "Regular",
+            "polygon": [
+              87,
+              437,
+              182,
+              437,
+              182,
+              462,
+              88,
+              463
+            ],
+            "confidence": 0.996,
+            "span": {
+              "offset": 202,
+              "length": 7
+            }
+          },
+          {
+            "content": "Drink",
+            "polygon": [
+              195,
+              437,
+              263,
+              436,
+              263,
+              462,
+              195,
+              462
+            ],
+            "confidence": 0.998,
+            "span": {
+              "offset": 210,
+              "length": 5
+            }
+          },
+          {
+            "content": "$0.00",
+            "polygon": [
+              497,
+              438,
+              565,
+              438,
+              565,
+              460,
+              497,
+              461
+            ],
+            "confidence": 0.995,
+            "span": {
+              "offset": 216,
+              "length": 5
+            }
+          },
+          {
+            "content": "1",
+            "polygon": [
+              36,
+              471,
+              48,
+              472,
+              48,
+              494,
+              36,
+              494
+            ],
+            "confidence": 0.992,
+            "span": {
+              "offset": 222,
+              "length": 1
+            }
+          },
+          {
+            "content": "Fries",
+            "polygon": [
+              64,
+              472,
+              129,
+              471,
+              129,
+              493,
+              64,
+              493
+            ],
+            "confidence": 0.996,
+            "span": {
+              "offset": 224,
+              "length": 5
+            }
+          },
+          {
+            "content": "$2.25",
+            "polygon": [
+              497,
+              472,
+              564,
+              472,
+              564,
+              494,
+              497,
+              495
+            ],
+            "confidence": 0.993,
+            "span": {
+              "offset": 230,
+              "length": 5
+            }
+          },
+          {
+            "content": "Sub",
+            "polygon": [
+              34,
+              527,
+              75,
+              527,
+              75,
+              550,
+              34,
+              550
+            ],
+            "confidence": 0.998,
+            "span": {
+              "offset": 236,
+              "length": 3
+            }
+          },
+          {
+            "content": "Total",
+            "polygon": [
+              89,
+              527,
+              155,
+              527,
+              155,
+              550,
+              89,
+              550
+            ],
+            "confidence": 0.994,
+            "span": {
+              "offset": 240,
+              "length": 5
+            }
+          },
+          {
+            "content": "$11.75",
+            "polygon": [
+              484,
+              528,
+              565,
+              527,
+              565,
+              550,
+              485,
+              551
+            ],
+            "confidence": 0.994,
+            "span": {
+              "offset": 246,
+              "length": 6
+            }
+          },
+          {
+            "content": "Sales",
+            "polygon": [
+              34,
+              561,
+              100,
+              561,
+              100,
+              584,
+              34,
+              584
+            ],
+            "confidence": 0.995,
+            "span": {
+              "offset": 253,
+              "length": 5
+            }
+          },
+          {
+            "content": "Tax",
+            "polygon": [
+              116,
+              561,
+              157,
+              561,
+              157,
+              583,
+              116,
+              584
+            ],
+            "confidence": 0.998,
+            "span": {
+              "offset": 259,
+              "length": 3
+            }
+          },
+          {
+            "content": "$0.85",
+            "polygon": [
+              497,
+              562,
+              564,
+              562,
+              564,
+              584,
+              497,
+              585
+            ],
+            "confidence": 0.996,
+            "span": {
+              "offset": 263,
+              "length": 5
+            }
+          },
+          {
+            "content": "Order",
+            "polygon": [
+              34,
+              618,
+              108,
+              618,
+              108,
+              642,
+              34,
+              642
+            ],
+            "confidence": 0.992,
+            "span": {
+              "offset": 269,
+              "length": 5
+            }
+          },
+          {
+            "content": "Total",
+            "polygon": [
+              123,
+              618,
+              196,
+              618,
+              196,
+              641,
+              123,
+              641
+            ],
+            "confidence": 0.992,
+            "span": {
+              "offset": 275,
+              "length": 5
+            }
+          },
+          {
+            "content": "$12.60",
+            "polygon": [
+              476,
+              619,
+              565,
+              618,
+              565,
+              642,
+              477,
+              644
+            ],
+            "confidence": 0.994,
+            "span": {
+              "offset": 281,
+              "length": 6
+            }
+          },
+          {
+            "content": "Visa",
+            "polygon": [
+              34,
+              674,
+              90,
+              674,
+              90,
+              695,
+              34,
+              695
+            ],
+            "confidence": 0.988,
+            "span": {
+              "offset": 288,
+              "length": 4
+            }
+          },
+          {
+            "content": "$12.60",
+            "polygon": [
+              484,
+              674,
+              565,
+              674,
+              565,
+              695,
+              485,
+              697
+            ],
+            "confidence": 0.993,
+            "span": {
+              "offset": 293,
+              "length": 6
+            }
+          },
+          {
+            "content": "Card#:",
+            "polygon": [
+              35,
+              707,
+              110,
+              706,
+              110,
+              729,
+              35,
+              730
+            ],
+            "confidence": 0.979,
+            "span": {
+              "offset": 300,
+              "length": 6
+            }
+          },
+          {
+            "content": "************",
+            "polygon": [
+              130,
+              706,
+              283,
+              706,
+              283,
+              729,
+              130,
+              729
+            ],
+            "confidence": 0.989,
+            "span": {
+              "offset": 307,
+              "length": 12
+            }
+          },
+          {
+            "content": "0000",
+            "polygon": [
+              287,
+              706,
+              341,
+              706,
+              341,
+              729,
+              287,
+              729
+            ],
+            "confidence": 0.988,
+            "span": {
+              "offset": 320,
+              "length": 4
+            }
+          },
+          {
+            "content": "Authorization:",
+            "polygon": [
+              34,
+              741,
+              216,
+              741,
+              216,
+              764,
+              34,
+              764
+            ],
+            "confidence": 0.993,
+            "span": {
+              "offset": 325,
+              "length": 14
+            }
+          },
+          {
+            "content": "000000",
+            "polygon": [
+              235,
+              741,
+              315,
+              741,
+              315,
+              764,
+              235,
+              764
+            ],
+            "confidence": 0.994,
+            "span": {
+              "offset": 340,
+              "length": 6
+            }
+          },
+          {
+            "content": "--",
+            "polygon": [
+              169,
+              797,
+              190,
+              797,
+              190,
+              819,
+              169,
+              819
+            ],
+            "confidence": 0.929,
+            "span": {
+              "offset": 347,
+              "length": 2
+            }
+          },
+          {
+            "content": ">",
+            "polygon": [
+              194,
+              797,
+              207,
+              797,
+              207,
+              820,
+              194,
+              819
+            ],
+            "confidence": 0.642,
+            "span": {
+              "offset": 350,
+              "length": 1
+            }
+          },
+          {
+            "content": "Order",
+            "polygon": [
+              221,
+              797,
+              287,
+              797,
+              287,
+              820,
+              221,
+              820
+            ],
+            "confidence": 0.993,
+            "span": {
+              "offset": 352,
+              "length": 5
+            }
+          },
+          {
+            "content": "Closed",
+            "polygon": [
+              300,
+              797,
+              378,
+              797,
+              378,
+              820,
+              300,
+              820
+            ],
+            "confidence": 0.994,
+            "span": {
+              "offset": 358,
+              "length": 6
+            }
+          },
+          {
+            "content": "<--",
+            "polygon": [
+              393,
+              798,
+              431,
+              797,
+              431,
+              820,
+              393,
+              820
+            ],
+            "confidence": 0.878,
+            "span": {
+              "offset": 365,
+              "length": 3
+            }
+          },
+          {
+            "content": "Thank",
+            "polygon": [
+              145,
+              853,
+              214,
+              853,
+              214,
+              878,
+              145,
+              878
+            ],
+            "confidence": 0.997,
+            "span": {
+              "offset": 369,
+              "length": 5
+            }
+          },
+          {
+            "content": "you",
+            "polygon": [
+              227,
+              853,
+              266,
+              853,
+              266,
+              879,
+              227,
+              879
+            ],
+            "confidence": 0.999,
+            "span": {
+              "offset": 375,
+              "length": 3
+            }
+          },
+          {
+            "content": "for",
+            "polygon": [
+              281,
+              853,
+              320,
+              853,
+              320,
+              879,
+              281,
+              879
+            ],
+            "confidence": 0.999,
+            "span": {
+              "offset": 379,
+              "length": 3
+            }
+          },
+          {
+            "content": "visiting!",
+            "polygon": [
+              333,
+              853,
+              449,
+              853,
+              449,
+              879,
+              333,
+              879
+            ],
+            "confidence": 0.995,
+            "span": {
+              "offset": 383,
+              "length": 9
+            }
+          },
+          {
+            "content": "SAMPLE",
+            "polygon": [
+              133,
+              887,
+              213,
+              887,
+              213,
+              910,
+              133,
+              910
+            ],
+            "confidence": 0.993,
+            "span": {
+              "offset": 393,
+              "length": 6
+            }
+          },
+          {
+            "content": "RECEIPT",
+            "polygon": [
+              228,
+              887,
+              320,
+              887,
+              320,
+              910,
+              228,
+              910
+            ],
+            "confidence": 0.992,
+            "span": {
+              "offset": 400,
+              "length": 7
+            }
+          },
+          {
+            "content": "-",
+            "polygon": [
+              335,
+              887,
+              343,
+              887,
+              343,
+              910,
+              335,
+              910
+            ],
+            "confidence": 0.993,
+            "span": {
+              "offset": 408,
+              "length": 1
+            }
+          },
+          {
+            "content": "NOT",
+            "polygon": [
+              361,
+              887,
+              399,
+              887,
+              399,
+              910,
+              361,
+              910
+            ],
+            "confidence": 0.997,
+            "span": {
+              "offset": 410,
+              "length": 3
+            }
+          },
+          {
+            "content": "REAL",
+            "polygon": [
+              413,
+              887,
+              465,
+              887,
+              465,
+              910,
+              413,
+              910
+            ],
+            "confidence": 0.992,
+            "span": {
+              "offset": 414,
+              "length": 4
+            }
+          }
+        ],
+        "lines": [
+          {
+            "content": "Sample Street Grill",
+            "polygon": [
+              93,
+              39,
+              505,
+              38,
+              505,
+              76,
+              93,
+              77
+            ],
+            "spans": [
+              {
+                "offset": 0,
+                "length": 19
+              }
+            ]
+          },
+          {
+            "content": "100 Example Blvd",
+            "polygon": [
+              193,
+              86,
+              407,
+              86,
+              407,
+              112,
+              193,
+              112
+            ],
+            "spans": [
+              {
+                "offset": 20,
+                "length": 16
+              }
+            ]
+          },
+          {
+            "content": "Anytown, UT 84000",
+            "polygon": [
+              185,
+              121,
+              413,
+              120,
+              413,
+              145,
+              185,
+              147
+            ],
+            "spans": [
+              {
+                "offset": 37,
+                "length": 17
+              }
+            ]
+          },
+          {
+            "content": "Phone (555) 010-0100",
+            "polygon": [
+              167,
+              154,
+              432,
+              154,
+              432,
+              179,
+              167,
+              179
+            ],
+            "spans": [
+              {
+                "offset": 55,
+                "length": 20
+              }
+            ]
+          },
+          {
+            "content": "01/15/2026",
+            "polygon": [
+              34,
+              212,
+              169,
+              211,
+              169,
+              234,
+              34,
+              234
+            ],
+            "spans": [
+              {
+                "offset": 76,
+                "length": 10
+              }
+            ]
+          },
+          {
+            "content": "12:30:45 PM",
+            "polygon": [
+              418,
+              212,
+              566,
+              211,
+              566,
+              233,
+              418,
+              234
+            ],
+            "spans": [
+              {
+                "offset": 87,
+                "length": 11
+              }
+            ]
+          },
+          {
+            "content": "Order Id: 1000000000000001",
+            "polygon": [
+              34,
+              245,
+              380,
+              245,
+              380,
+              268,
+              34,
+              268
+            ],
+            "spans": [
+              {
+                "offset": 99,
+                "length": 26
+              }
+            ]
+          },
+          {
+            "content": "12 - EAT-IN",
+            "polygon": [
+              35,
+              279,
+              183,
+              279,
+              183,
+              302,
+              35,
+              302
+            ],
+            "spans": [
+              {
+                "offset": 126,
+                "length": 11
+              }
+            ]
+          },
+          {
+            "content": "Employee: Sam T",
+            "polygon": [
+              34,
+              313,
+              237,
+              312,
+              237,
+              338,
+              34,
+              339
+            ],
+            "spans": [
+              {
+                "offset": 138,
+                "length": 15
+              }
+            ]
+          },
+          {
+            "content": "1 Chicken Tender Meal",
+            "polygon": [
+              35,
+              368,
+              313,
+              368,
+              313,
+              393,
+              35,
+              393
+            ],
+            "spans": [
+              {
+                "offset": 154,
+                "length": 21
+              }
+            ]
+          },
+          {
+            "content": "$9.50",
+            "polygon": [
+              497,
+              370,
+              564,
+              369,
+              564,
+              392,
+              498,
+              393
+            ],
+            "spans": [
+              {
+                "offset": 176,
+                "length": 5
+              }
+            ]
+          },
+          {
+            "content": "Honey Mustard",
+            "polygon": [
+              87,
+              403,
+              261,
+              403,
+              262,
+              428,
+              87,
+              428
+            ],
+            "spans": [
+              {
+                "offset": 182,
+                "length": 13
+              }
+            ]
+          },
+          {
+            "content": "$0.00",
+            "polygon": [
+              497,
+              404,
+              564,
+              404,
+              564,
+              427,
+              497,
+              427
+            ],
+            "spans": [
+              {
+                "offset": 196,
+                "length": 5
+              }
+            ]
+          },
+          {
+            "content": "Regular Drink",
+            "polygon": [
+              87,
+              437,
+              262,
+              436,
+              263,
+              462,
+              88,
+              463
+            ],
+            "spans": [
+              {
+                "offset": 202,
+                "length": 13
+              }
+            ]
+          },
+          {
+            "content": "$0.00",
+            "polygon": [
+              497,
+              438,
+              564,
+              437,
+              564,
+              460,
+              497,
+              461
+            ],
+            "spans": [
+              {
+                "offset": 216,
+                "length": 5
+              }
+            ]
+          },
+          {
+            "content": "1 Fries",
+            "polygon": [
+              36,
+              471,
+              129,
+              471,
+              129,
+              493,
+              36,
+              493
+            ],
+            "spans": [
+              {
+                "offset": 222,
+                "length": 7
+              }
+            ]
+          },
+          {
+            "content": "$2.25",
+            "polygon": [
+              497,
+              472,
+              564,
+              471,
+              564,
+              493,
+              497,
+              494
+            ],
+            "spans": [
+              {
+                "offset": 230,
+                "length": 5
+              }
+            ]
+          },
+          {
+            "content": "Sub Total",
+            "polygon": [
+              34,
+              527,
+              155,
+              527,
+              155,
+              549,
+              34,
+              550
+            ],
+            "spans": [
+              {
+                "offset": 236,
+                "length": 9
+              }
+            ]
+          },
+          {
+            "content": "$11.75",
+            "polygon": [
+              484,
+              528,
+              564,
+              527,
+              564,
+              550,
+              484,
+              550
+            ],
+            "spans": [
+              {
+                "offset": 246,
+                "length": 6
+              }
+            ]
+          },
+          {
+            "content": "Sales Tax",
+            "polygon": [
+              34,
+              561,
+              156,
+              561,
+              156,
+              583,
+              34,
+              583
+            ],
+            "spans": [
+              {
+                "offset": 253,
+                "length": 9
+              }
+            ]
+          },
+          {
+            "content": "$0.85",
+            "polygon": [
+              497,
+              562,
+              564,
+              562,
+              564,
+              584,
+              497,
+              584
+            ],
+            "spans": [
+              {
+                "offset": 263,
+                "length": 5
+              }
+            ]
+          },
+          {
+            "content": "Order Total",
+            "polygon": [
+              34,
+              618,
+              195,
+              618,
+              195,
+              641,
+              34,
+              642
+            ],
+            "spans": [
+              {
+                "offset": 269,
+                "length": 11
+              }
+            ]
+          },
+          {
+            "content": "$12.60",
+            "polygon": [
+              476,
+              619,
+              564,
+              618,
+              565,
+              642,
+              477,
+              643
+            ],
+            "spans": [
+              {
+                "offset": 281,
+                "length": 6
+              }
+            ]
+          },
+          {
+            "content": "Visa",
+            "polygon": [
+              34,
+              674,
+              89,
+              673,
+              89,
+              695,
+              34,
+              695
+            ],
+            "spans": [
+              {
+                "offset": 288,
+                "length": 4
+              }
+            ]
+          },
+          {
+            "content": "$12.60",
+            "polygon": [
+              484,
+              674,
+              564,
+              674,
+              564,
+              696,
+              484,
+              696
+            ],
+            "spans": [
+              {
+                "offset": 293,
+                "length": 6
+              }
+            ]
+          },
+          {
+            "content": "Card#: ************ 0000",
+            "polygon": [
+              35,
+              706,
+              341,
+              705,
+              341,
+              729,
+              35,
+              730
+            ],
+            "spans": [
+              {
+                "offset": 300,
+                "length": 24
+              }
+            ]
+          },
+          {
+            "content": "Authorization: 000000",
+            "polygon": [
+              34,
+              741,
+              314,
+              741,
+              314,
+              764,
+              34,
+              764
+            ],
+            "spans": [
+              {
+                "offset": 325,
+                "length": 21
+              }
+            ]
+          },
+          {
+            "content": "-- > Order Closed <--",
+            "polygon": [
+              169,
+              797,
+              430,
+              797,
+              430,
+              820,
+              169,
+              819
+            ],
+            "spans": [
+              {
+                "offset": 347,
+                "length": 21
+              }
+            ]
+          },
+          {
+            "content": "Thank you for visiting!",
+            "polygon": [
+              145,
+              852,
+              449,
+              853,
+              449,
+              879,
+              145,
+              878
+            ],
+            "spans": [
+              {
+                "offset": 369,
+                "length": 23
+              }
+            ]
+          },
+          {
+            "content": "SAMPLE RECEIPT - NOT REAL",
+            "polygon": [
+              133,
+              887,
+              465,
+              887,
+              465,
+              910,
+              133,
+              910
+            ],
+            "spans": [
+              {
+                "offset": 393,
+                "length": 25
+              }
+            ]
+          }
+        ],
+        "spans": [
+          {
+            "offset": 0,
+            "length": 418
+          }
+        ]
+      }
+    ],
+    "styles": [],
+    "documents": [
+      {
+        "docType": "receipt.retailMeal",
+        "boundingRegions": [
+          {
+            "pageNumber": 1,
+            "polygon": [
+              0,
+              0,
+              600,
+              0,
+              600,
+              950,
+              0,
+              950
+            ]
+          }
+        ],
+        "fields": {
+          "CountryRegion": {
+            "type": "countryRegion",
+            "valueCountryRegion": "USA",
+            "confidence": 0.995
+          },
+          "Items": {
+            "type": "array",
+            "valueArray": [
+              {
+                "type": "object",
+                "valueObject": {
+                  "Description": {
+                    "type": "string",
+                    "valueString": "Chicken Tender Meal",
+                    "content": "Chicken Tender Meal",
+                    "boundingRegions": [
+                      {
+                        "pageNumber": 1,
+                        "polygon": [
+                          63,
+                          368,
+                          314,
+                          368,
+                          314,
+                          393,
+                          63,
+                          393
+                        ]
+                      }
+                    ],
+                    "confidence": 0.98,
+                    "spans": [
+                      {
+                        "offset": 156,
+                        "length": 19
+                      }
+                    ]
+                  },
+                  "Quantity": {
+                    "type": "number",
+                    "valueNumber": 1,
+                    "content": "1",
+                    "boundingRegions": [
+                      {
+                        "pageNumber": 1,
+                        "polygon": [
+                          35,
+                          368,
+                          48,
+                          368,
+                          48,
+                          393,
+                          35,
+                          393
+                        ]
+                      }
+                    ],
+                    "confidence": 0.986,
+                    "spans": [
+                      {
+                        "offset": 154,
+                        "length": 1
+                      }
+                    ]
+                  },
+                  "TotalPrice": {
+                    "type": "currency",
+                    "valueCurrency": {
+                      "currencySymbol": "$",
+                      "amount": 9.5,
+                      "currencyCode": "USD"
+                    },
+                    "content": "$9.50",
+                    "boundingRegions": [
+                      {
+                        "pageNumber": 1,
+                        "polygon": [
+                          497,
+                          370,
+                          565,
+                          370,
+                          565,
+                          392,
+                          498,
+                          393
+                        ]
+                      }
+                    ],
+                    "confidence": 0.988,
+                    "spans": [
+                      {
+                        "offset": 176,
+                        "length": 5
+                      }
+                    ]
+                  }
+                },
+                "content": "1 Chicken Tender Meal\n$9.50\nHoney Mustard\n$0.00\nRegular Drink\n$0.00",
+                "boundingRegions": [
+                  {
+                    "pageNumber": 1,
+                    "polygon": [
+                      35,
+                      368,
+                      565,
+                      365,
+                      566,
+                      461,
+                      35,
+                      464
+                    ]
+                  }
+                ],
+                "confidence": 0.961,
+                "spans": [
+                  {
+                    "offset": 154,
+                    "length": 67
+                  }
+                ]
+              },
+              {
+                "type": "object",
+                "valueObject": {
+                  "Description": {
+                    "type": "string",
+                    "valueString": "Fries",
+                    "content": "Fries",
+                    "boundingRegions": [
+                      {
+                        "pageNumber": 1,
+                        "polygon": [
+                          64,
+                          472,
+                          129,
+                          471,
+                          129,
+                          493,
+                          64,
+                          493
+                        ]
+                      }
+                    ],
+                    "confidence": 0.983,
+                    "spans": [
+                      {
+                        "offset": 224,
+                        "length": 5
+                      }
+                    ]
+                  },
+                  "Quantity": {
+                    "type": "number",
+                    "valueNumber": 1,
+                    "content": "1",
+                    "boundingRegions": [
+                      {
+                        "pageNumber": 1,
+                        "polygon": [
+                          36,
+                          471,
+                          48,
+                          472,
+                          48,
+                          494,
+                          36,
+                          494
+                        ]
+                      }
+                    ],
+                    "confidence": 0.986,
+                    "spans": [
+                      {
+                        "offset": 222,
+                        "length": 1
+                      }
+                    ]
+                  },
+                  "TotalPrice": {
+                    "type": "currency",
+                    "valueCurrency": {
+                      "currencySymbol": "$",
+                      "amount": 2.25,
+                      "currencyCode": "USD"
+                    },
+                    "content": "$2.25",
+                    "boundingRegions": [
+                      {
+                        "pageNumber": 1,
+                        "polygon": [
+                          497,
+                          472,
+                          564,
+                          472,
+                          564,
+                          494,
+                          497,
+                          495
+                        ]
+                      }
+                    ],
+                    "confidence": 0.988,
+                    "spans": [
+                      {
+                        "offset": 230,
+                        "length": 5
+                      }
+                    ]
+                  }
+                },
+                "content": "1 Fries\n$2.25",
+                "boundingRegions": [
+                  {
+                    "pageNumber": 1,
+                    "polygon": [
+                      36,
+                      471,
+                      564,
+                      467,
+                      564,
+                      494,
+                      36,
+                      498
+                    ]
+                  }
+                ],
+                "confidence": 0.985,
+                "spans": [
+                  {
+                    "offset": 222,
+                    "length": 13
+                  }
+                ]
+              }
+            ]
+          },
+          "MerchantAddress": {
+            "type": "address",
+            "content": "100 Example Blvd\nAnytown, UT 84000",
+            "boundingRegions": [
+              {
+                "pageNumber": 1,
+                "polygon": [
+                  185,
+                  86,
+                  413,
+                  86,
+                  413,
+                  147,
+                  185,
+                  147
+                ]
+              }
+            ],
+            "confidence": 0.986,
+            "spans": [
+              {
+                "offset": 20,
+                "length": 34
+              }
+            ],
+            "valueAddress": {
+              "houseNumber": "100",
+              "road": "Example Blvd",
+              "postalCode": "84000",
+              "city": "Anytown",
+              "state": "UT",
+              "streetAddress": "100 Example Blvd"
+            }
+          },
+          "MerchantName": {
+            "type": "string",
+            "valueString": "Sample Street Grill",
+            "content": "Sample Street Grill",
+            "boundingRegions": [
+              {
+                "pageNumber": 1,
+                "polygon": [
+                  93,
+                  39,
+                  505,
+                  36,
+                  505,
+                  75,
+                  93,
+                  78
+                ]
+              }
+            ],
+            "confidence": 0.971,
+            "spans": [
+              {
+                "offset": 0,
+                "length": 19
+              }
+            ]
+          },
+          "MerchantPhoneNumber": {
+            "type": "phoneNumber",
+            "valuePhoneNumber": "+15550100100",
+            "content": "(555) 010-0100",
+            "boundingRegions": [
+              {
+                "pageNumber": 1,
+                "polygon": [
+                  250,
+                  154,
+                  433,
+                  154,
+                  433,
+                  180,
+                  250,
+                  180
+                ]
+              }
+            ],
+            "confidence": 0.986,
+            "spans": [
+              {
+                "offset": 61,
+                "length": 14
+              }
+            ]
+          },
+          "ReceiptType": {
+            "type": "string",
+            "valueString": "Meal",
+            "confidence": 0.97
+          },
+          "Subtotal": {
+            "type": "currency",
+            "valueCurrency": {
+              "currencySymbol": "$",
+              "amount": 11.75,
+              "currencyCode": "USD"
+            },
+            "content": "$11.75",
+            "boundingRegions": [
+              {
+                "pageNumber": 1,
+                "polygon": [
+                  484,
+                  528,
+                  565,
+                  527,
+                  565,
+                  550,
+                  485,
+                  551
+                ]
+              }
+            ],
+            "confidence": 0.985,
+            "spans": [
+              {
+                "offset": 246,
+                "length": 6
+              }
+            ]
+          },
+          "TaxDetails": {
+            "type": "array",
+            "valueArray": [
+              {
+                "type": "object",
+                "valueObject": {
+                  "Amount": {
+                    "type": "currency",
+                    "valueCurrency": {
+                      "currencySymbol": "$",
+                      "amount": 0.85,
+                      "currencyCode": "USD"
+                    },
+                    "content": "$0.85",
+                    "boundingRegions": [
+                      {
+                        "pageNumber": 1,
+                        "polygon": [
+                          497,
+                          562,
+                          564,
+                          562,
+                          564,
+                          584,
+                          497,
+                          585
+                        ]
+                      }
+                    ],
+                    "confidence": 0.964,
+                    "spans": [
+                      {
+                        "offset": 263,
+                        "length": 5
+                      }
+                    ]
+                  },
+                  "Description": {
+                    "type": "string",
+                    "valueString": "Sales Tax",
+                    "content": "Sales Tax",
+                    "boundingRegions": [
+                      {
+                        "pageNumber": 1,
+                        "polygon": [
+                          34,
+                          561,
+                          157,
+                          561,
+                          157,
+                          584,
+                          34,
+                          584
+                        ]
+                      }
+                    ],
+                    "confidence": 0.962,
+                    "spans": [
+                      {
+                        "offset": 253,
+                        "length": 9
+                      }
+                    ]
+                  }
+                },
+                "content": "Sales Tax\n$0.85",
+                "boundingRegions": [
+                  {
+                    "pageNumber": 1,
+                    "polygon": [
+                      34,
+                      561,
+                      564,
+                      557,
+                      564,
+                      584,
+                      34,
+                      588
+                    ]
+                  }
+                ],
+                "confidence": 0.983,
+                "spans": [
+                  {
+                    "offset": 253,
+                    "length": 15
+                  }
+                ]
+              }
+            ]
+          },
+          "Total": {
+            "type": "currency",
+            "valueCurrency": {
+              "currencySymbol": "$",
+              "amount": 12.6,
+              "currencyCode": "USD"
+            },
+            "content": "$12.60",
+            "boundingRegions": [
+              {
+                "pageNumber": 1,
+                "polygon": [
+                  476,
+                  619,
+                  565,
+                  618,
+                  565,
+                  642,
+                  477,
+                  644
+                ]
+              }
+            ],
+            "confidence": 0.986,
+            "spans": [
+              {
+                "offset": 281,
+                "length": 6
+              }
+            ]
+          },
+          "TotalTax": {
+            "type": "currency",
+            "valueCurrency": {
+              "currencySymbol": "$",
+              "amount": 0.85,
+              "currencyCode": "USD"
+            },
+            "content": "$0.85",
+            "boundingRegions": [
+              {
+                "pageNumber": 1,
+                "polygon": [
+                  497,
+                  562,
+                  564,
+                  562,
+                  564,
+                  584,
+                  497,
+                  585
+                ]
+              }
+            ],
+            "confidence": 0.964,
+            "spans": [
+              {
+                "offset": 263,
+                "length": 5
+              }
+            ]
+          },
+          "TransactionDate": {
+            "type": "date",
+            "valueDate": "2026-01-15",
+            "content": "01/15/2026",
+            "boundingRegions": [
+              {
+                "pageNumber": 1,
+                "polygon": [
+                  34,
+                  212,
+                  169,
+                  211,
+                  169,
+                  234,
+                  34,
+                  234
+                ]
+              }
+            ],
+            "confidence": 0.987,
+            "spans": [
+              {
+                "offset": 76,
+                "length": 10
+              }
+            ]
+          },
+          "TransactionTime": {
+            "type": "time",
+            "valueTime": "12:30:45",
+            "content": "12:30:45 PM",
+            "boundingRegions": [
+              {
+                "pageNumber": 1,
+                "polygon": [
+                  418,
+                  211,
+                  567,
+                  211,
+                  567,
+                  234,
+                  418,
+                  234
+                ]
+              }
+            ],
+            "confidence": 0.988,
+            "spans": [
+              {
+                "offset": 87,
+                "length": 11
+              }
+            ]
+          }
+        },
+        "confidence": 0.97,
+        "spans": [
+          {
+            "offset": 0,
+            "length": 418
+          }
+        ]
+      }
+    ],
+    "contentFormat": "text"
+  }
+}
