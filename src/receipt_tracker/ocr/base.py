@@ -6,6 +6,10 @@ from typing import Protocol
 from receipt_tracker.models import ParsedReceipt
 
 
+class ProviderConfigError(Exception):
+    """A provider can't start because its settings (e.g. keys in .env) are missing or invalid."""
+
+
 class OcrProvider(Protocol):
     name: str
 

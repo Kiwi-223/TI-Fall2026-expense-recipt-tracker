@@ -12,7 +12,7 @@ from dotenv import load_dotenv
 
 from receipt_tracker import __version__
 from receipt_tracker.models import ParsedReceipt
-from receipt_tracker.ocr import UnknownProviderError, get_provider
+from receipt_tracker.ocr import ProviderConfigError, get_provider
 
 app = typer.Typer(
     help="Import receipts into a local expense ledger.",
@@ -61,7 +61,7 @@ def import_receipt(
     """
     try:
         provider = get_provider()
-    except UnknownProviderError as exc:
+    except ProviderConfigError as exc:
         typer.echo(f"Error: {exc}", err=True)
         raise typer.Exit(code=2) from None
 

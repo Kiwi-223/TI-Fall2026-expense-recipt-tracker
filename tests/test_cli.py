@@ -69,3 +69,10 @@ def test_import_provider_failure_exits_1(monkeypatch):
     assert result.exit_code == 1
     assert "broken could not read" in result.output
     assert "service did not respond" in result.output
+
+
+def test_import_with_azure_but_no_settings_exits_2(monkeypatch):
+    monkeypatch.setenv("OCR_PROVIDER", "azure")
+    result = runner.invoke(app, ["import", str(SAMPLE1)])
+    assert result.exit_code == 2
+    assert "AZURE_DOCINTEL_ENDPOINT" in result.output
