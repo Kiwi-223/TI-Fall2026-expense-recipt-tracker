@@ -32,8 +32,8 @@ testpaths = ["tests"]
 [tool.ruff]
 line-length = 100
 target-version = "py312"
-# Code snippets in the docs are illustrations, not code to lint.
-extend-exclude = ["docs"]
+# Code snippets in Markdown (docs/, AGENTS.md, ...) are illustrations, not code to lint.
+extend-exclude = ["docs", "*.md"]
 
 [tool.ruff.lint]
 # E/F: pycodestyle + pyflakes, I: import sorting, UP: modern syntax, B: common bugs
